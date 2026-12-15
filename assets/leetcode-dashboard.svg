@@ -36,17 +36,17 @@
       <circle cx="0" cy="0" r="46" stroke="#21262d" stroke-width="9" fill="none" />
       <circle cx="0" cy="0" r="46" stroke="#ffa116" stroke-width="9" stroke-linecap="round" fill="none"
               stroke-dasharray="289.0 0.0" transform="rotate(-90)" />
-      <text x="0" y="8" text-anchor="middle" class="big-stat">224</text>
+      <text x="0" y="8" text-anchor="middle" class="big-stat">225</text>
       <text x="0" y="26" text-anchor="middle" class="sub-stat">SOLVED</text>
     </g>
 
     <!-- Stat Highlights on Right -->
     <g transform="translate(148, 34)">
       <text x="0" y="0" class="meta-key">Acceptance</text>
-      <text x="0" y="22" class="orange-val">87.3%</text>
+      <text x="0" y="22" class="orange-val">87.4%</text>
 
       <text x="0" y="52" class="meta-key">Global Rank</text>
-      <text x="0" y="74" class="meta-val">#779,827</text>
+      <text x="0" y="74" class="meta-val">#780,262</text>
     </g>
   </g>
 
@@ -65,7 +65,7 @@
     <!-- Medium Bar -->
     <g transform="translate(25, 66)">
       <text x="0" y="0" class="diff-lbl" fill="#ffb800">Medium</text>
-      <text x="310" y="0" text-anchor="end" class="meta-val">142 <tspan fill="#8b949e" font-weight="500" font-size="12">/ 1720</tspan></text>
+      <text x="310" y="0" text-anchor="end" class="meta-val">143 <tspan fill="#8b949e" font-weight="500" font-size="12">/ 1720</tspan></text>
       <rect x="0" y="8" width="310" height="8" class="bar-bg" />
       <rect x="0" y="8" width="24" height="8" fill="#ffb800" rx="4" />
     </g>
